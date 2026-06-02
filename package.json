@@ -1,0 +1,22 @@
+{
+  "name": "comp1112-java-quiz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "COMP 1112 Object Oriented Programming (Java) — lightweight learning platform with quiz + in-browser Java IDE.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.6.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "license": "MIT"
+}

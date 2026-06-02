@@ -1,0 +1,1110 @@
+{
+  "meta": {
+    "course": "COMP 1112",
+    "title": "Object Oriented Programming (Java)",
+    "institution": "Işık University",
+    "description": "Question bank extracted from the course questions.docx and supplemented with additional Java-focused questions matching the same academic style and difficulty.",
+    "version": 1
+  },
+  "questions": [
+    {
+      "id": "mcq-001",
+      "type": "mcq",
+      "topic": "OOP Principles",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following is not a principle of Object-Oriented Programming?",
+      "options": ["Encapsulation", "Polymorphism", "Inheritance", "Compilation"],
+      "answer": 3,
+      "explanation": "Encapsulation, polymorphism, inheritance (and abstraction) are core OOP principles. Compilation is a build step, not an OOP principle."
+    },
+    {
+      "id": "mcq-002",
+      "type": "mcq",
+      "topic": "Objects & Instantiation",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the correct syntax to create an object of the class Student?",
+      "options": [
+        "Student obj = new Student();",
+        "Student obj = Student();",
+        "Student obj = Student.new();",
+        "Student obj = create Student();"
+      ],
+      "answer": 0,
+      "explanation": "Objects in Java are instantiated with the new operator followed by a constructor call."
+    },
+    {
+      "id": "mcq-003",
+      "type": "mcq",
+      "topic": "Inheritance",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which keyword is used to inherit a class in Java?",
+      "options": ["implements", "extends", "inherits", "super"],
+      "answer": 1,
+      "explanation": "A subclass inherits from a superclass using the extends keyword. implements is used for interfaces."
+    },
+    {
+      "id": "mcq-004",
+      "type": "mcq",
+      "topic": "Constructors",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which method is called when an object is created?",
+      "options": ["finalize()", "main()", "start()", "constructor"],
+      "answer": 3,
+      "explanation": "A constructor is invoked automatically when an object is instantiated with new."
+    },
+    {
+      "id": "mcq-005",
+      "type": "mcq",
+      "topic": "Methods & Output",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the output of the following code?",
+      "code": "class Test {\n    public void display() {\n        System.out.println(\"Hello, World!\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Test obj = new Test();\n        obj.display();\n    }\n}",
+      "options": ["Hello, Java!", "Hello,World!", "Error", "Hello, World!"],
+      "answer": 3,
+      "explanation": "The display() method prints the exact string \"Hello, World!\"."
+    },
+    {
+      "id": "mcq-006",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following is an example of a checked exception?",
+      "options": ["NullPointerException", "ClassCastException", "IOException", "ArithmeticException"],
+      "answer": 2,
+      "explanation": "IOException is a checked exception. The others extend RuntimeException and are unchecked."
+    },
+    {
+      "id": "mcq-007",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which statement is true about the throw keyword?",
+      "options": [
+        "It is used to declare an exception in the method signature.",
+        "It is used to throw an exception explicitly in the program.",
+        "It is used to create a new instance of an exception.",
+        "It is used to handle exceptions."
+      ],
+      "answer": 1,
+      "explanation": "throw explicitly raises an exception. throws declares it; catch handles it; new creates instances."
+    },
+    {
+      "id": "mcq-008",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following exceptions is an unchecked exception?",
+      "options": ["IOException", "SQLException", "NullPointerException", "InterruptedException"],
+      "answer": 2,
+      "explanation": "NullPointerException extends RuntimeException, so it is unchecked. The others are checked exceptions."
+    },
+    {
+      "id": "mcq-009",
+      "type": "mcq",
+      "topic": "Custom Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "How can you define a custom exception class in Java?",
+      "options": [
+        "Extend the Throwable class.",
+        "Implement the Exception interface.",
+        "Extend the Exception class.",
+        "Implement the Error interface."
+      ],
+      "answer": 2,
+      "explanation": "Custom exceptions normally extend Exception (checked) or RuntimeException (unchecked). Exception is a class, not an interface."
+    },
+    {
+      "id": "mcq-010",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements is true about the finally block?",
+      "options": [
+        "It is executed only if an exception is thrown.",
+        "It is executed only if no exception is thrown.",
+        "It is executed regardless of whether an exception is thrown or not.",
+        "It must be followed by a catch block."
+      ],
+      "answer": 2,
+      "explanation": "The finally block always executes after try/catch, whether or not an exception occurs."
+    },
+    {
+      "id": "mcq-011",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the output of the following code?",
+      "code": "try {\n    System.out.print(\"Try block \");\n} catch (Exception e) {\n    System.out.print(\"Catch block \");\n} finally {\n    System.out.print(\"Finally block \");\n}",
+      "options": ["Try block", "Try block Finally block", "Try block Catch block", "Catch block Finally block"],
+      "answer": 1,
+      "explanation": "No exception is thrown, so the catch block is skipped, but finally always runs."
+    },
+    {
+      "id": "mcq-012",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which exception is thrown when an attempt is made to use a null reference in a place where an object is required?",
+      "options": ["NullPointerException", "IllegalArgumentException", "IndexOutOfBoundsException", "ClassCastException"],
+      "answer": 0,
+      "explanation": "Dereferencing a null reference triggers a NullPointerException."
+    },
+    {
+      "id": "mcq-013",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What does the following method declaration mean?",
+      "code": "public void myMethod() throws IOException",
+      "options": [
+        "The method does not handle IOException and must be handled by the calling method.",
+        "The method will never throw an IOException.",
+        "The method handles IOException internally.",
+        "The method cannot be called without catching IOException."
+      ],
+      "answer": 0,
+      "explanation": "throws declares that the method may propagate the exception, so callers must handle or re-declare it."
+    },
+    {
+      "id": "mcq-014",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What will be the output of the following code?",
+      "code": "try {\n    int a = 10 / 0;\n} catch (ArithmeticException e) {\n    System.out.print(\"Arithmetic Exception \");\n} catch (Exception e) {\n    System.out.print(\"Exception \");\n} finally {\n    System.out.print(\"Finally \");\n}",
+      "options": ["Arithmetic Exception", "Arithmetic Exception Finally", "Exception Finally", "Finally"],
+      "answer": 1,
+      "explanation": "Division by zero throws ArithmeticException, caught by the first block, then finally runs."
+    },
+    {
+      "id": "mcq-015",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which exception is thrown when a specified file is not found?",
+      "options": ["IOException", "FileNotFoundException", "NullPointerException", "FileException"],
+      "answer": 1,
+      "explanation": "FileNotFoundException (a subclass of IOException) is the most specific exception for a missing file."
+    },
+    {
+      "id": "mcq-016",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What will be the output of the following code?",
+      "code": "try {\n    int[] arr = new int[5];\n    arr[5] = 10;\n} catch (ArrayIndexOutOfBoundsException e) {\n    System.out.print(\"Array Index Out Of Bounds \");\n} catch (Exception e) {\n    System.out.print(\"Exception \");\n} finally {\n    System.out.print(\"Finally \");\n}",
+      "options": ["Array Index Out Of Bounds", "Array Index Out Of Bounds Finally", "Exception Finally", "Finally"],
+      "answer": 1,
+      "explanation": "Index 5 is out of bounds for length 5, so ArrayIndexOutOfBoundsException is caught, then finally runs."
+    },
+    {
+      "id": "mcq-017",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following is true about the throws keyword?",
+      "options": [
+        "It is used to throw an exception explicitly.",
+        "It is used to declare that a method can throw an exception.",
+        "It is used to catch exceptions.",
+        "It is used within a catch block to rethrow an exception."
+      ],
+      "answer": 1,
+      "explanation": "throws appears in the method signature to declare possible exceptions."
+    },
+    {
+      "id": "mcq-018",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What will be the output of the following code?",
+      "code": "public class Test {\n    public static void main(String[] args) {\n        try {\n            int a = 5 / 0;\n        } catch (Exception e) {\n            System.out.print(\"Exception \");\n        }\n        System.out.print(\"End of try-catch \");\n    }\n}",
+      "options": ["Exception", "Exception End of try-catch", "End of try-catch", "Runtime Exception"],
+      "answer": 1,
+      "explanation": "The exception is caught, then execution continues normally after the try-catch."
+    },
+    {
+      "id": "mcq-019",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following will not compile?",
+      "options": [
+        "throw new IOException(\"File not found\");",
+        "throw new NullPointerException(\"Null value\");",
+        "throw new Exception(\"General exception\");",
+        "throw new String(\"This is not an exception\");"
+      ],
+      "answer": 3,
+      "explanation": "You can only throw Throwable subclasses. String is not throwable, so it fails to compile."
+    },
+    {
+      "id": "mcq-020",
+      "type": "mcq",
+      "topic": "Custom Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the correct way to create a custom checked exception?",
+      "options": [
+        "public class MyException extends RuntimeException { }",
+        "public class MyException extends Exception { }",
+        "public class MyException implements Exception { }",
+        "public class MyException extends Throwable { }"
+      ],
+      "answer": 1,
+      "explanation": "A checked exception extends Exception (but not RuntimeException). Extending RuntimeException makes it unchecked."
+    },
+    {
+      "id": "mcq-021",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following will execute the finally block even if no exception is thrown?",
+      "options": [
+        "try { int a = 5 / 0; } finally { System.out.println(\"Finally\"); }",
+        "try { int a = 5 / 5; } finally { System.out.println(\"Finally\"); }",
+        "try { throw new Exception(); } finally { System.out.println(\"Finally\"); }",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "finally always executes regardless of whether an exception is thrown, so all options run it."
+    },
+    {
+      "id": "mcq-022",
+      "type": "mcq",
+      "topic": "Exceptions & Control Flow",
+      "source": "extracted",
+      "points": 5,
+      "question": "What will be the output of the following code?",
+      "code": "public class Test {\n    public static void main(String[] args) {\n        try {\n            System.out.print(\"Try block \");\n            return;\n        } catch (Exception e) {\n            System.out.print(\"Catch block \");\n        } finally {\n            System.out.print(\"Finally block \");\n        }\n    }\n}",
+      "options": ["Try block", "Try block Finally block", "Finally block", "Try block Catch block Finally block"],
+      "answer": 1,
+      "explanation": "Even with a return inside try, the finally block executes before the method actually returns."
+    },
+    {
+      "id": "mcq-023",
+      "type": "mcq",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements about interfaces in Java is true?",
+      "options": [
+        "Interfaces can have constructors.",
+        "Interfaces can contain instance variables.",
+        "Interfaces can have method implementations.",
+        "Interfaces can extend multiple classes."
+      ],
+      "answer": 2,
+      "explanation": "Since Java 8, interfaces can have default and static method implementations. They cannot have constructors or instance variables, and they extend interfaces (not classes)."
+    },
+    {
+      "id": "mcq-024",
+      "type": "mcq",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the main purpose of interfaces in Java?",
+      "options": [
+        "To provide a way to achieve multiple inheritance.",
+        "To define a blueprint for a class without providing the implementation.",
+        "To enforce encapsulation of data.",
+        "To define abstract classes."
+      ],
+      "answer": 1,
+      "explanation": "An interface specifies a contract (a blueprint of methods) that implementing classes must fulfill."
+    },
+    {
+      "id": "mcq-025",
+      "type": "mcq",
+      "topic": "Abstraction",
+      "source": "extracted",
+      "points": 5,
+      "question": "In Java, how is abstraction achieved?",
+      "options": [
+        "By using inheritance.",
+        "By using interfaces.",
+        "By using abstract classes and interfaces.",
+        "By using polymorphism."
+      ],
+      "answer": 2,
+      "explanation": "Abstraction is achieved through abstract classes (0–100% abstract) and interfaces (100% abstract)."
+    },
+    {
+      "id": "mcq-026",
+      "type": "mcq",
+      "topic": "UML",
+      "source": "extracted",
+      "points": 5,
+      "question": "What does UML stand for?",
+      "options": [
+        "Unified Model Language",
+        "Universal Model Language",
+        "Unified Modeling Language",
+        "Universal Modeling Language"
+      ],
+      "answer": 2,
+      "explanation": "UML stands for Unified Modeling Language."
+    },
+    {
+      "id": "mcq-027",
+      "type": "mcq",
+      "topic": "UML",
+      "source": "extracted",
+      "points": 5,
+      "question": "In a UML class diagram, what does an arrow with a hollow triangle represent?",
+      "options": ["Inheritance", "Association", "Aggregation", "Composition"],
+      "answer": 0,
+      "explanation": "A solid line with a hollow (unfilled) triangle pointing to the superclass denotes inheritance/generalization."
+    },
+    {
+      "id": "mcq-028",
+      "type": "mcq",
+      "topic": "UML",
+      "source": "extracted",
+      "points": 5,
+      "question": "In UML, how are interfaces represented in a class diagram (implementation/realization)?",
+      "options": [
+        "With a solid line connecting the interface to the implementing class.",
+        "With a dashed line connecting the interface to the implementing class.",
+        "With a solid arrow pointing from the interface to the implementing class.",
+        "With a dashed arrow pointing from the interface to the implementing class."
+      ],
+      "answer": 3,
+      "explanation": "Realization (a class implementing an interface) is shown as a dashed line with a hollow triangle arrowhead pointing to the interface."
+    },
+    {
+      "id": "mcq-029",
+      "type": "mcq",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 5,
+      "question": "In object-oriented programming, what is an abstract class?",
+      "options": [
+        "A class that cannot be instantiated and may contain abstract methods.",
+        "A class that is open for extension but closed for modification.",
+        "A class that is declared with the abstract keyword and cannot have any instance variables.",
+        "A class that contains only static methods and variables."
+      ],
+      "answer": 0,
+      "explanation": "An abstract class cannot be instantiated directly and may declare abstract methods to be implemented by subclasses."
+    },
+    {
+      "id": "mcq-030",
+      "type": "mcq",
+      "topic": "this keyword",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the main purpose of the this keyword in Java?",
+      "options": [
+        "It refers to the superclass of the current class.",
+        "It is used to access the current instance of a class.",
+        "It is used to call methods of other classes.",
+        "It is used to initialize instance variables in a constructor."
+      ],
+      "answer": 1,
+      "explanation": "this is a reference to the current object instance. (super refers to the superclass.)"
+    },
+    {
+      "id": "mcq-031",
+      "type": "mcq",
+      "topic": "Method Overriding",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is method override in Java?",
+      "options": [
+        "Providing a new implementation for a method in a subclass that is already defined in the superclass.",
+        "Creating multiple methods with the same name but different parameters in the same class.",
+        "Invoking a method of another class.",
+        "Hiding the implementation details of a method from the outside world."
+      ],
+      "answer": 0,
+      "explanation": "Overriding replaces a superclass method's behavior in a subclass using the same signature."
+    },
+    {
+      "id": "mcq-032",
+      "type": "mcq",
+      "topic": "Method Overriding",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements about method override is true?",
+      "options": [
+        "Method override can only occur within the same class.",
+        "Method override allows a subclass to inherit methods from its superclass.",
+        "Method override is a feature of method overloading.",
+        "Method override involves creating multiple methods with the same name but different parameters."
+      ],
+      "answer": 1,
+      "explanation": "Overriding occurs across the inheritance relationship: a subclass provides its own version of an inherited method."
+    },
+    {
+      "id": "mcq-033",
+      "type": "mcq",
+      "topic": "Method Overloading",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is method overload in Java?",
+      "options": [
+        "Providing a new implementation for a method in a subclass.",
+        "Creating multiple methods with the same name but different parameters in the same class.",
+        "Inheriting methods from a superclass to a subclass.",
+        "Accessing methods of another class."
+      ],
+      "answer": 1,
+      "explanation": "Overloading defines several methods with the same name but different parameter lists in the same class."
+    },
+    {
+      "id": "mcq-034",
+      "type": "mcq",
+      "topic": "Method Overloading",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements about method overload is true?",
+      "options": [
+        "Method overload can only occur within the same class.",
+        "Method overload allows a subclass to inherit methods from its superclass.",
+        "Method overload involves creating multiple methods with the same name and the same parameters.",
+        "Method overload allows a method in a subclass to replace a method in its superclass."
+      ],
+      "answer": 0,
+      "explanation": "Overloaded methods share a name but differ in parameters, all within the same class."
+    },
+    {
+      "id": "mcq-035",
+      "type": "mcq",
+      "topic": "Polymorphism",
+      "source": "extracted",
+      "points": 5,
+      "question": "Consider the following code snippet. What will be the output of the main method?",
+      "code": "class Vehicle {\n    public void drive() {\n        System.out.println(\"Driving a vehicle\");\n    }\n}\nclass Car extends Vehicle {\n    @Override\n    public void drive() {\n        System.out.println(\"Driving a car\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle vehicle = new Car();\n        vehicle.drive();\n    }\n}",
+      "options": ["\"Driving a vehicle\"", "\"Driving a car\"", "Compilation Error", "Runtime Error"],
+      "answer": 1,
+      "explanation": "Dynamic binding selects the overriding Car.drive() at runtime based on the actual object type."
+    },
+    {
+      "id": "mcq-036",
+      "type": "mcq",
+      "topic": "Custom Exceptions",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the output of this code?",
+      "code": "class CustomException extends Exception {\n    public CustomException(String message) { super(message); }\n}\nclass Example {\n    public void method() throws CustomException {\n        throw new CustomException(\"Custom Exception thrown from method\");\n    }\n    public void display() throws CustomException { method(); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Example example = new Example();\n        try {\n            example.display();\n        } catch (RuntimeException e) {\n            System.out.println(\"Caught in Main: \" + e.getMessage());\n        }\n    }\n}",
+      "options": [
+        "Custom Exception thrown from method",
+        "Caught in Main: Custom Exception thrown from method",
+        "CustomException: Custom Exception thrown from method",
+        "Compilation Error"
+      ],
+      "answer": 3,
+      "explanation": "main() may receive CustomException (a checked exception) but only catches RuntimeException and does not declare or handle CustomException, so it fails to compile."
+    },
+    {
+      "id": "mcq-037",
+      "type": "mcq",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 5,
+      "question": "Does a class have to be abstract if it does not include any abstract methods?",
+      "options": [
+        "Yes, all classes must be abstract if they do not include any abstract methods.",
+        "No, a class does not have to be abstract even if it does not include any abstract methods.",
+        "Only if the class is part of an abstract inheritance hierarchy.",
+        "It depends on whether the class is declared with the abstract keyword or not."
+      ],
+      "answer": 1,
+      "explanation": "Ordinary (concrete) classes have no abstract methods and need not be abstract. A class with no abstract methods may still optionally be declared abstract."
+    },
+    {
+      "id": "mcq-038",
+      "type": "mcq",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 5,
+      "question": "Can abstract classes be instantiated?",
+      "options": [
+        "Yes, abstract classes can be instantiated directly using the new keyword.",
+        "No, abstract classes cannot be instantiated directly using the new keyword.",
+        "Only if the abstract class contains at least one concrete method.",
+        "It depends on whether the abstract class is declared with the abstract keyword or not."
+      ],
+      "answer": 1,
+      "explanation": "Abstract classes cannot be instantiated with new; only their concrete subclasses can."
+    },
+    {
+      "id": "mcq-039",
+      "type": "mcq",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements about abstract classes in Java is true?",
+      "options": [
+        "Abstract classes cannot have any concrete methods.",
+        "Abstract classes can not be instantiated directly using the new keyword.",
+        "Abstract classes must include at least one abstract method.",
+        "Abstract classes cannot have constructors."
+      ],
+      "answer": 1,
+      "explanation": "Abstract classes cannot be instantiated, but they may have concrete methods, constructors, and zero abstract methods."
+    },
+    {
+      "id": "mcq-040",
+      "type": "mcq",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 5,
+      "question": "Consider the following code. What is wrong with this code?",
+      "code": "class MyClass {\n    public abstract void myMethod();\n}",
+      "options": [
+        "The MyClass class should be marked as abstract.",
+        "Abstract methods cannot be declared inside non-abstract classes.",
+        "The myMethod() should have a return type.",
+        "The MyClass class should implement an interface."
+      ],
+      "answer": 0,
+      "explanation": "A class containing an abstract method must itself be declared abstract. (Option B states the same rule but A is the canonical fix; myMethod() already has return type void.)"
+    },
+    {
+      "id": "mcq-041",
+      "type": "mcq",
+      "topic": "Polymorphism",
+      "source": "extracted",
+      "points": 5,
+      "question": "Consider the following code. What will be the output of the main method?",
+      "code": "class Animal {\n    public void sound() {\n        System.out.println(\"Animal makes a sound\");\n    }\n}\nclass Dog extends Animal {\n    @Override\n    public void sound() {\n        System.out.println(\"Dog barks\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Animal animal = new Dog();\n        animal.sound();\n    }\n}",
+      "options": ["Animal makes a sound", "Dog barks", "Compilation Error", "Runtime Error"],
+      "answer": 1,
+      "explanation": "The overriding Dog.sound() is selected at runtime via dynamic binding."
+    },
+    {
+      "id": "mcq-042",
+      "type": "mcq",
+      "topic": "Access Modifiers",
+      "source": "extracted",
+      "points": 5,
+      "question": "What is the significance of the protected access modifier in Java?",
+      "options": [
+        "It allows access only within the same class.",
+        "It allows access within the same package and by subclasses.",
+        "It allows access from any class in the same package.",
+        "It allows access from any class in any package."
+      ],
+      "answer": 1,
+      "explanation": "protected members are visible within the same package and to subclasses (including those in other packages)."
+    },
+    {
+      "id": "mcq-043",
+      "type": "mcq",
+      "topic": "Access Modifiers",
+      "source": "extracted",
+      "points": 5,
+      "question": "Which of the following statements about protected members in Java is correct?",
+      "options": [
+        "protected members can be accessed by any class in the same package.",
+        "protected members can be accessed by subclasses only.",
+        "protected members cannot be accessed outside the class in which they are declared.",
+        "protected members can only be accessed within the same class."
+      ],
+      "answer": 0,
+      "explanation": "protected grants package-wide access plus subclass access, so any class in the same package can access them."
+    },
+    {
+      "id": "mcq-044",
+      "type": "mcq",
+      "topic": "Access Modifiers",
+      "source": "extracted",
+      "points": 5,
+      "question": "Consider the following code. In a different package, which classes can access myProtectedField directly?",
+      "code": "package mypackage;\npublic class MyClass {\n    protected int myProtectedField;\n}",
+      "options": [
+        "Only classes within the mypackage package.",
+        "Any class in any package.",
+        "Only subclasses of MyClass.",
+        "No class outside the mypackage package."
+      ],
+      "answer": 2,
+      "explanation": "Outside the declaring package, only subclasses of MyClass can access the inherited protected field (through inheritance)."
+    },
+    {
+      "id": "fill-001",
+      "type": "fill",
+      "topic": "Inheritance",
+      "source": "extracted",
+      "points": 4,
+      "question": "The keyword used to create a subclass in Java is _______.",
+      "answer": ["extends"],
+      "explanation": "Subclasses are declared with the extends keyword."
+    },
+    {
+      "id": "fill-002",
+      "type": "fill",
+      "topic": "Inheritance",
+      "source": "extracted",
+      "points": 4,
+      "question": "In Java, _______ is the mechanism by which one class acquires the properties and methods of another class.",
+      "answer": ["inheritance"],
+      "explanation": "Inheritance lets one class acquire the members of another."
+    },
+    {
+      "id": "fill-003",
+      "type": "fill",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 4,
+      "question": "An interface in Java is declared using the _______ keyword.",
+      "answer": ["interface"],
+      "explanation": "The interface keyword declares an interface."
+    },
+    {
+      "id": "fill-004",
+      "type": "fill",
+      "topic": "Interfaces & Inheritance",
+      "source": "extracted",
+      "points": 6,
+      "question": "A class can implement multiple _______ but can only extend one _______.",
+      "blanks": 2,
+      "answer": ["interfaces", "class"],
+      "explanation": "Java allows multiple interface implementation but only single class inheritance."
+    },
+    {
+      "id": "fill-005",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "The _______ block is used to handle exceptions in Java.",
+      "answer": ["catch"],
+      "explanation": "The catch block handles exceptions raised in the try block."
+    },
+    {
+      "id": "fill-006",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "If a method does not handle a checked exception, it must declare it using the _______ keyword.",
+      "answer": ["throws"],
+      "explanation": "throws declares checked exceptions that propagate out of a method."
+    },
+    {
+      "id": "fill-007",
+      "type": "fill",
+      "topic": "Abstract Methods",
+      "source": "extracted",
+      "points": 4,
+      "question": "An abstract method is a method that is declared without a _______.",
+      "answer": ["body", "implementation"],
+      "explanation": "Abstract methods have no body/implementation; they only define a signature."
+    },
+    {
+      "id": "fill-008",
+      "type": "fill",
+      "topic": "Interfaces vs Abstract Classes",
+      "source": "extracted",
+      "points": 6,
+      "question": "An interface contains _______ methods (by default), while an abstract class can have both _______ and _______ methods.",
+      "blanks": 3,
+      "answer": ["abstract", "abstract", "concrete"],
+      "explanation": "Interface methods are abstract by default; abstract classes mix abstract and concrete methods.",
+      "lenient": true
+    },
+    {
+      "id": "fill-009",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "In Java, an exception that must be either caught or declared in the method signature is known as a _______ exception.",
+      "answer": ["checked"],
+      "explanation": "Checked exceptions must be handled or declared (the catch-or-declare rule)."
+    },
+    {
+      "id": "fill-010",
+      "type": "fill",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 6,
+      "question": "To define a method with a body in an interface, you can only use the keywords _______, _______.",
+      "blanks": 2,
+      "answer": ["default", "static"],
+      "explanation": "Interface methods with bodies must be default or static (private methods also exist since Java 9, but default/static are the canonical answer).",
+      "lenient": true
+    },
+    {
+      "id": "fill-011",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "The _______ keyword is used in a method to indicate that the method might throw an exception.",
+      "answer": ["throws"],
+      "explanation": "throws in the signature declares exceptions the method might propagate."
+    },
+    {
+      "id": "fill-012",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "The root class for all exceptions in Java is _______.",
+      "answer": ["Throwable"],
+      "explanation": "Throwable is the superclass of both Exception and Error."
+    },
+    {
+      "id": "fill-013",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "Unchecked exceptions are subclasses of _______.",
+      "answer": ["RuntimeException"],
+      "explanation": "Unchecked exceptions extend RuntimeException."
+    },
+    {
+      "id": "fill-014",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "Checked exceptions are subclasses of _______ (but not of RuntimeException).",
+      "answer": ["Exception"],
+      "explanation": "Checked exceptions extend Exception without extending RuntimeException."
+    },
+    {
+      "id": "fill-015",
+      "type": "fill",
+      "topic": "Custom Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "The _______ keyword is used to create a custom exception class by extending the Exception class.",
+      "answer": ["extends"],
+      "explanation": "A custom exception extends Exception (or RuntimeException)."
+    },
+    {
+      "id": "fill-016",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "An exception thrown during the execution of a method that is not handled within the method must be declared in the method signature using the _______ clause.",
+      "answer": ["throws"],
+      "explanation": "The throws clause declares propagated exceptions."
+    },
+    {
+      "id": "fill-017",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "_______ is a common runtime exception that occurs when attempting to access an array with an invalid index.",
+      "answer": ["ArrayIndexOutOfBoundsException", "IndexOutOfBoundsException"],
+      "explanation": "ArrayIndexOutOfBoundsException is thrown for invalid array indices."
+    },
+    {
+      "id": "fill-018",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "When an exception is thrown, the runtime system searches for an appropriate _______ block to handle the exception.",
+      "answer": ["catch"],
+      "explanation": "The runtime searches the call stack for a matching catch block."
+    },
+    {
+      "id": "fill-019",
+      "type": "fill",
+      "topic": "Exceptions",
+      "source": "extracted",
+      "points": 4,
+      "question": "The _______ block is always executed after the try and catch blocks, regardless of whether an exception is thrown or not.",
+      "answer": ["finally"],
+      "explanation": "The finally block always runs after try/catch."
+    },
+    {
+      "id": "tf-001",
+      "type": "truefalse",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 3,
+      "question": "In Java, an abstract class can be instantiated directly using the new keyword.",
+      "answer": false,
+      "explanation": "Abstract classes cannot be instantiated directly."
+    },
+    {
+      "id": "tf-002",
+      "type": "truefalse",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 3,
+      "question": "All methods in an interface are implicitly public and abstract (for classic, non-default/static methods).",
+      "answer": true,
+      "explanation": "Traditional interface methods are implicitly public and abstract."
+    },
+    {
+      "id": "tf-003",
+      "type": "truefalse",
+      "topic": "Inheritance",
+      "source": "extracted",
+      "points": 3,
+      "question": "A class can inherit from multiple classes in Java.",
+      "answer": false,
+      "explanation": "Java supports single class inheritance only (multiple inheritance is via interfaces)."
+    },
+    {
+      "id": "tf-004",
+      "type": "truefalse",
+      "topic": "Constructors",
+      "source": "extracted",
+      "points": 3,
+      "question": "A subclass constructor must always call the superclass constructor explicitly.",
+      "answer": false,
+      "explanation": "If not called explicitly, the compiler inserts an implicit super() call to the no-arg constructor."
+    },
+    {
+      "id": "tf-005",
+      "type": "truefalse",
+      "topic": "Access Modifiers",
+      "source": "extracted",
+      "points": 3,
+      "question": "A protected member of a superclass can be accessed by any subclass, regardless of its package.",
+      "answer": true,
+      "explanation": "Subclasses can access inherited protected members even across packages."
+    },
+    {
+      "id": "tf-006",
+      "type": "truefalse",
+      "topic": "Interfaces",
+      "source": "extracted",
+      "points": 3,
+      "question": "An interface in Java can have static methods.",
+      "answer": true,
+      "explanation": "Since Java 8, interfaces can declare static methods."
+    },
+    {
+      "id": "tf-007",
+      "type": "truefalse",
+      "topic": "Method Overriding",
+      "source": "extracted",
+      "points": 3,
+      "question": "It is possible to override a private method in a subclass.",
+      "answer": false,
+      "explanation": "Private methods are not inherited and cannot be overridden (only hidden/redefined independently)."
+    },
+    {
+      "id": "tf-008",
+      "type": "truefalse",
+      "topic": "final keyword",
+      "source": "extracted",
+      "points": 3,
+      "question": "A class marked as final cannot be extended.",
+      "answer": true,
+      "explanation": "final classes cannot be subclassed."
+    },
+    {
+      "id": "tf-009",
+      "type": "truefalse",
+      "topic": "Encapsulation",
+      "source": "extracted",
+      "points": 3,
+      "question": "Encapsulation in Java is mainly concerned with hiding data within a class.",
+      "answer": true,
+      "explanation": "Encapsulation bundles data with methods and hides internal state."
+    },
+    {
+      "id": "tf-010",
+      "type": "truefalse",
+      "topic": "Abstract Classes",
+      "source": "extracted",
+      "points": 3,
+      "question": "Abstract classes can have both abstract and concrete methods.",
+      "answer": true,
+      "explanation": "Abstract classes may mix abstract and concrete (implemented) methods."
+    },
+
+    {
+      "id": "gen-mcq-001",
+      "type": "mcq",
+      "topic": "Encapsulation",
+      "source": "generated",
+      "points": 5,
+      "question": "Which combination of access modifier and method type best supports encapsulation of an instance field balance?",
+      "options": [
+        "public field with no getter/setter",
+        "private field with public getter and setter methods",
+        "protected field accessed directly from other packages",
+        "static public field shared by all instances"
+      ],
+      "answer": 1,
+      "explanation": "Encapsulation keeps fields private and exposes controlled access via public getters/setters."
+    },
+    {
+      "id": "gen-mcq-002",
+      "type": "mcq",
+      "topic": "Static Members",
+      "source": "generated",
+      "points": 5,
+      "question": "What is the output of the following code?",
+      "code": "public class Counter {\n    static int count = 0;\n    Counter() { count++; }\n    public static void main(String[] args) {\n        new Counter();\n        new Counter();\n        new Counter();\n        System.out.println(count);\n    }\n}",
+      "options": ["0", "1", "3", "Compilation Error"],
+      "answer": 2,
+      "explanation": "count is a class (static) variable shared by all instances; three constructions increment it to 3."
+    },
+    {
+      "id": "gen-mcq-003",
+      "type": "mcq",
+      "topic": "Polymorphism",
+      "source": "generated",
+      "points": 5,
+      "question": "Which form of polymorphism is resolved at compile time?",
+      "options": ["Method overriding", "Method overloading", "Dynamic binding", "Virtual method dispatch"],
+      "answer": 1,
+      "explanation": "Overloading is resolved at compile time (static binding); overriding is resolved at runtime (dynamic binding)."
+    },
+    {
+      "id": "gen-mcq-004",
+      "type": "mcq",
+      "topic": "Interfaces",
+      "source": "generated",
+      "points": 5,
+      "question": "Given interface Shape { double area(); }, which class declaration correctly implements it?",
+      "options": [
+        "public class Circle extends Shape { public double area() { return 3.14; } }",
+        "public class Circle implements Shape { public double area() { return 3.14; } }",
+        "public class Circle implements Shape { double area() { return 3.14; } }",
+        "public class Circle inherits Shape { public double area() { return 3.14; } }"
+      ],
+      "answer": 1,
+      "explanation": "Use implements for an interface, and the overriding method must be public (interface methods are public)."
+    },
+    {
+      "id": "gen-mcq-005",
+      "type": "mcq",
+      "topic": "Constructors",
+      "source": "generated",
+      "points": 5,
+      "question": "What is the output of the following code?",
+      "code": "class A {\n    A() { System.out.print(\"A \"); }\n}\nclass B extends A {\n    B() { System.out.print(\"B \"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        new B();\n    }\n}",
+      "options": ["B", "A B", "B A", "A"],
+      "answer": 1,
+      "explanation": "The superclass constructor runs first (implicit super()), printing \"A \" then \"B \"."
+    },
+    {
+      "id": "gen-mcq-006",
+      "type": "mcq",
+      "topic": "Exceptions",
+      "source": "generated",
+      "points": 5,
+      "question": "In a try-catch with multiple catch blocks, in what order should the catch clauses appear?",
+      "options": [
+        "Most general (superclass) exceptions first",
+        "Most specific (subclass) exceptions first",
+        "Order does not matter",
+        "Checked exceptions must always come after unchecked ones"
+      ],
+      "answer": 1,
+      "explanation": "More specific subclasses must be caught before their superclasses, or the code fails to compile (unreachable catch)."
+    },
+    {
+      "id": "gen-mcq-007",
+      "type": "mcq",
+      "topic": "String & equals",
+      "source": "generated",
+      "points": 5,
+      "question": "What is the output of the following code?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String a = new String(\"hi\");\n        String b = new String(\"hi\");\n        System.out.println((a == b) + \" \" + a.equals(b));\n    }\n}",
+      "options": ["true true", "false true", "true false", "false false"],
+      "answer": 1,
+      "explanation": "== compares references (different objects, so false); equals() compares contents (so true)."
+    },
+    {
+      "id": "gen-mcq-008",
+      "type": "mcq",
+      "topic": "Abstraction",
+      "source": "generated",
+      "points": 5,
+      "question": "An abstract class GeometricObject has an abstract method getArea(). A subclass Circle extends it but does NOT implement getArea(). What happens?",
+      "options": [
+        "Circle compiles normally",
+        "Circle must also be declared abstract, otherwise it will not compile",
+        "getArea() is automatically inherited with an empty body",
+        "A runtime exception is thrown when Circle is instantiated"
+      ],
+      "answer": 1,
+      "explanation": "A concrete subclass must implement all inherited abstract methods; otherwise it must itself be abstract."
+    },
+
+    {
+      "id": "code-001",
+      "type": "coding",
+      "topic": "Classes & Objects",
+      "source": "generated",
+      "points": 15,
+      "question": "Define a class named Greeter with a method greet() that prints exactly: Hello, COMP 1112! Then, in main, create an object and call greet(). Complete the program so it prints the expected output.",
+      "starterCode": "public class Main {\n    // TODO: define greet() and call it from main\n    public static void main(String[] args) {\n\n    }\n}",
+      "expectedOutput": "Hello, COMP 1112!",
+      "explanation": "Tests basic class definition, object creation, and method invocation."
+    },
+    {
+      "id": "code-002",
+      "type": "coding",
+      "topic": "Inheritance & Overriding",
+      "source": "generated",
+      "points": 20,
+      "question": "Create a superclass Animal with a method sound() that prints \"Some sound\". Create a subclass Cat that overrides sound() to print \"Meow\". In main, assign a new Cat to an Animal reference and call sound(). The program must print: Meow",
+      "starterCode": "// Define Animal and Cat, then demonstrate dynamic binding in main.\npublic class Main {\n    public static void main(String[] args) {\n        // TODO: Animal a = new Cat(); a.sound();\n    }\n}",
+      "expectedOutput": "Meow",
+      "explanation": "Tests inheritance, overriding, and runtime polymorphism (dynamic binding)."
+    },
+    {
+      "id": "code-003",
+      "type": "coding",
+      "topic": "Exception Handling",
+      "source": "generated",
+      "points": 20,
+      "question": "Write code that attempts to divide 10 by 0 inside a try block. Catch the ArithmeticException and print \"Cannot divide by zero\". Then, in a finally block, print \"Done\". The expected full output is two lines: \"Cannot divide by zero\" then \"Done\".",
+      "starterCode": "public class Main {\n    public static void main(String[] args) {\n        // TODO: try / catch (ArithmeticException) / finally\n    }\n}",
+      "expectedOutput": "Cannot divide by zero\nDone",
+      "explanation": "Tests try-catch-finally control flow with a specific exception type."
+    },
+    {
+      "id": "code-004",
+      "type": "coding",
+      "topic": "Encapsulation",
+      "source": "generated",
+      "points": 20,
+      "question": "Create a class BankAccount with a private double field balance, a deposit(double) method, and a getBalance() method. In main, create an account, deposit 100 then 50, and print the balance. The program must print: 150.0",
+      "starterCode": "public class Main {\n    public static void main(String[] args) {\n        // TODO: build BankAccount with private balance + deposit + getBalance\n    }\n}",
+      "expectedOutput": "150.0",
+      "explanation": "Tests encapsulation with a private field exposed through public methods."
+    },
+    {
+      "id": "code-005",
+      "type": "coding",
+      "topic": "Custom Exceptions",
+      "source": "generated",
+      "points": 25,
+      "question": "Define a custom checked exception InvalidAgeException (extends Exception). Write a method checkAge(int age) that throws it when age < 18, with the message \"Underage\". In main, call checkAge(15) inside a try-catch and print the caught exception's message. The program must print: Underage",
+      "starterCode": "public class Main {\n    // TODO: define InvalidAgeException and checkAge(int)\n    public static void main(String[] args) {\n        // TODO: call checkAge(15) and catch the exception\n    }\n}",
+      "expectedOutput": "Underage",
+      "explanation": "Tests defining and using a custom checked exception with throw/throws and getMessage()."
+    }
+  ]
+}
