@@ -2,6 +2,7 @@
 
 A lightweight, web-based learning platform for the Işık University **COMP 1112 — Object Oriented Programming** course. It combines a graded quiz (multiple-choice, fill-in-the-blank, true/false) with **coding challenges** that compile and run real Java in the browser through a built-in **Monaco** editor.
 
+
 ## Features
 
 1. **Hardcoded question bank** — `src/data/questions.json` contains every question extracted from the course `questions.docx`, plus additional Java-focused questions generated to match the same academic style and difficulty.
